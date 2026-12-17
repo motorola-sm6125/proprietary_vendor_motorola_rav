@@ -5,6 +5,13 @@
 PRODUCT_SOONG_NAMESPACES += \
     vendor/motorola/rav
 
+PRODUCT_PACKAGES += \
+    CarrierConfigOverlay
+
+PRODUCT_COPY_FILES += \
+    vendor/motorola/rav/proprietary/product/etc/CarrierSettings/carrier_list.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/carrier_list.pb \
+    vendor/motorola/rav/proprietary/product/etc/CarrierSettings/others.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/others.pb
+
 PRODUCT_COPY_FILES += \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/FT8006U_Pramboot.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/FT8006U_Pramboot.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin \
