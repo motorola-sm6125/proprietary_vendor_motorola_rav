@@ -22,6 +22,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/inxr_Himax_firmware.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/inxr_Himax_firmware.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/inxr_Himax_mpfw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/inxr_Himax_mpfw.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/inxr_hx_criteria.csv:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/inxr_hx_criteria.csv \
+    vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_fw.bin \
+    vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/novatek_ts_mp.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_mp.bin \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/adsp_avs_config.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/adsp_avs_config.acdb \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/na/Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/na/Bluetooth_cal.acdb \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/na/Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/na/Codec_cal.acdb \
@@ -114,6 +116,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/rav/proprietary/vendor/firmware/inxr_Himax_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/inxr_Himax_firmware.bin \
     vendor/motorola/rav/proprietary/vendor/firmware/inxr_Himax_mpfw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/inxr_Himax_mpfw.bin \
     vendor/motorola/rav/proprietary/vendor/firmware/inxr_hx_criteria.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/inxr_hx_criteria.csv \
+    vendor/motorola/rav/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_fw.bin \
+    vendor/motorola/rav/proprietary/vendor/firmware/novatek_ts_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_ts_mp.bin \
     vendor/motorola/rav/proprietary/vendor/usr/idc/uinput-fpc.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-fpc.idc \
     vendor/motorola/rav/proprietary/vendor/usr/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl
 
