@@ -13,6 +13,12 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/rav/proprietary/product/etc/CarrierSettings/others.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/others.pb
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/rav/proprietary/product/etc/init/init.motcamera2.rc:$(TARGET_COPY_OUT_PRODUCT)/etc/init/init.motcamera2.rc \
+    vendor/motorola/rav/proprietary/product/etc/permissions/com.motorola.camera2.content.ai.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera2.content.ai.xml \
+    vendor/motorola/rav/proprietary/product/etc/permissions/com.motorola.camera2.logan.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera2.logan.xml \
+    vendor/motorola/rav/proprietary/product/etc/permissions/deviceowner-configuration-com.motorola.camera2.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/deviceowner-configuration-com.motorola.camera2.xml \
+    vendor/motorola/rav/proprietary/product/etc/permissions/privapp-permissions-com.motorola.camera2.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.camera2.xml \
+    vendor/motorola/rav/proprietary/product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera2.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera2.xml \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/FT8006U_Pramboot.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/FT8006U_Pramboot.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech-boe-ft8009-09-0000-rav.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech-boev-ft8009-0e-0000-rav.bin \
@@ -24,6 +30,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/inxr_hx_criteria.csv:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/inxr_hx_criteria.csv \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_fw.bin \
     vendor/motorola/rav/proprietary/recovery/root/vendor/firmware/novatek_ts_mp.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_mp.bin \
+    vendor/motorola/rav/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml \
+    vendor/motorola/rav/proprietary/system/etc/permissions/moto-core_services.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-core_services.xml \
+    vendor/motorola/rav/proprietary/system/etc/permissions/moto-settings.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-settings.xml \
+    vendor/motorola/rav/proprietary/system_ext/etc/public.libraries-motocamera.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-motocamera.txt \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/adsp_avs_config.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/adsp_avs_config.acdb \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/na/Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/na/Bluetooth_cal.acdb \
     vendor/motorola/rav/proprietary/vendor/etc/acdbdata/na/Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/na/Codec_cal.acdb \
@@ -327,4 +337,13 @@ PRODUCT_PACKAGES += \
     libvideoutils \
     vendor_lib_rfsa_adsp_tas25xx_TI_0_bin \
     vendor_lib_rfsa_adsp_tas25xx_TI_1_bin \
-    init.audio.specified_para
+    libmcf_native_window_helper.motocamera \
+    MotoSignatureApp \
+    MotCamera2AI \
+    MotCamera2 \
+    MotorolaSettingsProvider \
+    com.motorola.motosignature \
+    moto-core_services \
+    moto-settings \
+    init.audio.specified_para \
+    motsettings
